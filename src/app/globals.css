@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AWS Diatype font faces */
+@font-face { font-family: 'AWS Diatype'; src: url('https://ext.same-assets.com/2775165721/2162632340.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'AWS Diatype'; src: url('https://ext.same-assets.com/2775165721/2661152188.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'AWS Diatype'; src: url('https://ext.same-assets.com/2775165721/1591940509.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
+:root {
+  --background: 12 12% 3%;
+  --foreground: 0 0% 98%;
+  --muted: 240 3.7% 15.9%;
+  --muted-foreground: 240 5% 64.9%;
+  --card: 240 10% 6%;
+  --card-foreground: 0 0% 98%;
+  --border: 240 4.9% 15%;
+  --accent: 263 90% 54%; /* Kiro purple */
+}
+
+html, body { height: 100%; }
+body { @apply bg-black text-zinc-100 antialiased; font-family: 'AWS Diatype', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+
+.container { @apply mx-auto max-w-6xl px-4; }
+
+.section { @apply py-20 md:py-28; }
+
+.gradient-purple { background: radial-gradient(80% 80% at 50% 0%, rgba(168,85,247,0.25) 0%, rgba(168,85,247,0.05) 40%, transparent 70%); }
+
+.card { @apply rounded-2xl border border-zinc-800 bg-zinc-950/60 backdrop-blur; }
+
+.button-primary { @apply inline-flex items-center gap-2 rounded-full bg-violet-600 px-5 py-2 text-sm font-semibold text-white shadow hover:bg-violet-500; }
+.button-secondary { @apply inline-flex items-center gap-2 rounded-full border border-zinc-700 px-5 py-2 text-sm font-semibold text-zinc-100 hover:bg-zinc-900; }
